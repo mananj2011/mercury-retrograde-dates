@@ -10,7 +10,7 @@
 
 If the day made no difference, about 12 of 60 would fall in a retrograde, so 14 says nothing either way. Every company on the list is there because it became well known, so it cannot show whether a date helps or hurts.
 
-[famous-companies-mercury.csv](famous-companies-mercury.csv) has each date, what it marks (founded, incorporated, opened or launched), the retrograde it fell in and the source. [Each company's chart](https://chiefofstars.com/companies).
+[famous-companies-mercury.csv](famous-companies-mercury.csv) has each date, what it marks (founded, incorporated, opened or launched), the retrograde it fell in and the source. [Each company's chart](https://chiefofstars.com/companies). [The same list as a web page](https://chiefofstars.com/companies-founded-during-mercury-retrograde).
 
 ## Accuracy
 
