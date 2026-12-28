@@ -1,0 +1,35 @@
+Mercury retrograde and launches: the test, written before the data was pulled
+28 December 2026
+
+QUESTION
+Do launches posted while Mercury is retrograde do worse than launches posted at other times?
+
+LAUNCHES
+Every "Show HN" post on Hacker News from 1 January 2013 to 30 November 2026, as returned by the
+public Hacker News Search API (https://hn.algolia.com/api). Every post the API returns, whatever
+happened to it. None chosen or removed by hand. Points are as read on the day of the pull.
+
+DURING RETROGRADE
+Mercury is retrograde (moving backwards as seen from Earth) at 12:00 UTC on the UTC day of the post.
+
+MAIN MEASURE
+The share of posts that reached 50 points or more.
+
+OTHER MEASURES, reported whatever they show
+1. The share that reached 10 points or more.
+2. Posts per day (do people launch less often during retrograde?).
+3. Median points of "Launch HN" posts, the launches of Y Combinator companies.
+
+COMPARISON
+The difference (during retrograde minus other times) is worked out inside each calendar year, then
+averaged, with each year weighted by its number of retrograde posts (by retrograde days for posts
+per day). This stops changes in Hacker News over the years from passing as an effect.
+
+LUCK CHECK
+Slide the whole retrograde calendar along by every whole number of days from 30 to (length of the
+period minus 30), wrapping around, and compute the same difference each time. The p value is the
+share of slid calendars with a difference at least as large in either direction.
+
+WHAT WILL COUNT
+p below 0.05 on the main measure is a difference. Anything on the other measures is a lead to check,
+not a finding. The result is published whichever way it comes out.

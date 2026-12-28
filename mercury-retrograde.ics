@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Chief of Stars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mercury retrograde
+NAME:Mercury retrograde
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:mercury-retrograde-2026-02-26@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20260226T064711Z
+DTEND:20260320T193454Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2026-06-29@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20260629T173712Z
+DTEND:20260723T225618Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2026-10-24@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20261024T071420Z
+DTEND:20261113T155256Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2027-02-09@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20270209T173536Z
+DTEND:20270303T123533Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2027-06-10@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20270610T181907Z
+DTEND:20270704T194001Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2027-10-07@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20271007T143906Z
+DTEND:20271028T141108Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2028-01-24@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20280124T110324Z
+DTEND:20280214T123928Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2028-05-21@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20280521T083948Z
+DTEND:20280614T060653Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+BEGIN:VEVENT
+UID:mercury-retrograde-2028-09-19@chiefofstars.com
+DTSTAMP:20261227T231240Z
+DTSTART:20280919T163007Z
+DTEND:20281011T102955Z
+SUMMARY:Mercury retrograde
+DESCRIPTION:By tradition\, a time to hold launches\, contracts and system 
+ switches.\nhttps://chiefofstars.com/launch-during-mercury-retrograde
+END:VEVENT
+END:VCALENDAR
