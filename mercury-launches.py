@@ -241,6 +241,11 @@ def analyse():
         # Not in the plan: the same measure on the posts whose title names YC.
         "launch_median_yc": check(lambda c: median(c, yc_on)),
     }
+    # Added after the result: how often a real gap of this size (in points) would pass the bar on the main
+    # measure, taking it to add to the luck seen in the fake calendars.
+    fake = [share(4, flags[-k:] + flags[:-k]) for k in range(30, n - 29)]
+    bar = sorted(map(abs, fake))[int(0.95 * len(fake))]
+    result["chance_of_passing"] = {str(gap): round(100 * sum(abs(x - gap) >= bar for x in fake) / len(fake)) for gap in (0.45, 0.7)}
     return result
 
 

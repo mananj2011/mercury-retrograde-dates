@@ -23,15 +23,15 @@ Every Show HN post from 1 January 2013 to 30 November 2026 that the public Hacke
 
 ## Method
 
-The difference is worked out inside each calendar year, then averaged, weighting each year by its retrograde posts (by retrograde days for posts per day). To check for luck, the whole retrograde calendar was slid along by every whole number of days from 30 to the length of the period minus 30, giving 5,023 fake calendars. p is the share of fake calendars with a gap at least as large in either direction.
+The difference is worked out inside each calendar year, then averaged, weighting each year by its retrograde posts (by retrograde days for posts per day). To check for luck, the whole retrograde calendar was slid along by every whole number of days from 30 to the number of days in the whole range minus 30, giving 5,023 fake calendars. p is the share of fake calendars with a gap at least as large in either direction.
 
 The question, measures, method and bar were written down before the posts were downloaded (mercury-launches-plan.txt). No outside body holds a copy, so that order rests on our word.
 
 ## Limits
 
-- Not seeing a gap is not the same as there being none. A gap under about 0.45 of a percentage point could hide in this count.
-- A simpler test that treats every post as independent gives p = 0.005. It was not planned. It is misled by change inside each year: in 2025 the share reaching 50 points fell from 5.8% in the first quarter to 3.2% in the last. Compared within the same month the gap is 0.24 and p = 0.14.
-- The Launch HN median leans high by chance alone: fake calendars average +4.5. 210 of those posts do not name Y Combinator in the title. On the other 956 the gap is -4.8 points (p = 0.62). This split was not planned.
+- Not seeing a gap is not the same as there being none. A gap had to reach about 0.45 of a percentage point to pass. A real gap of that size would pass about half the time (54%), and one of 0.7 about four times in five (79%).
+- A simpler test that treats every post as independent gives p = 0.005. It is misled by change inside each year: in 2025 the share reaching 50 points fell from 5.8% in the first quarter to 3.2% in the last. The same simple test run within each month gives a gap of 0.24 and p = 0.145. Neither of these two was planned.
+- The Launch HN median leans high by chance alone: fake calendars average +4.5. 210 of those posts do not have "YC" as a word in the title. On the other 956 the gap is -4.8 points (p = 0.62). This split was not planned.
 - Show HN is one kind of launch, and points are not sales or users.
 - Posts missing from the public search are missing here. It has none for 6 January 2014.
 - This tests one rule. It does not test the rest of electional astrology.
