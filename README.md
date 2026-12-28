@@ -10,6 +10,8 @@ Positions agree with the Swiss Ephemeris to within 20 arcseconds and retrograde 
 
 ## The study files
 
+Archived on Zenodo, DOI [10.5281/zenodo.25707227](https://doi.org/10.5281/zenodo.25707227). Also on Kaggle: [the launch data](https://www.kaggle.com/datasets/mananjain10/mercury-retrograde-vs-show-hn-launches) and [the dates](https://www.kaggle.com/datasets/mananjain10/mercury-retrograde-dates-1960-to-2035).
+
 - [study.md](study.md): result, method and limits
 - [mercury-launches-plan.txt](mercury-launches-plan.txt): the test as written down before the posts were downloaded
 - [mercury-launches.py](mercury-launches.py): reads the two CSV files and prints every figure (Python only)

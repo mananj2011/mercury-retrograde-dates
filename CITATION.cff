@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the Zenodo record."
+title: "Mercury retrograde and launches: 209,768 Show HN posts, 2013 to 2026"
+type: dataset
+authors:
+  - name: "Chief of Stars"
+doi: 10.5281/zenodo.25707227
+url: "https://chiefofstars.com/does-mercury-retrograde-affect-launches"
+license: CC-BY-4.0
+date-released: 2026-12-28
