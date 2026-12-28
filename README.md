@@ -4,6 +4,14 @@
 - **Calendar to subscribe to:** https://chiefofstars.com/mercury-retrograde.ics
 - **Does it hurt launches?** Show HN posts made while Mercury was retrograde reached 50 points a little less often (5.6% against 6.2%). Compared within each year the gap is 0.36 of a percentage point, p = 0.14 against a bar of 0.05 set in advance: not counted as a difference, and not ruled out. [Method and data](https://chiefofstars.com/does-mercury-retrograde-affect-launches)
 
+## Were famous companies founded during Mercury retrograde?
+
+14 of 60 well-known companies were: Amazon, Chipotle, Cisco, General Electric, In-N-Out Burger, Infosys, Lamborghini, Mistral AI, Netflix, Palantir, Qantas, Snowflake, The New York Times and Twitter. The other 46, Apple among them, started while Mercury was direct.
+
+If the day made no difference, about 12 of 60 would fall in a retrograde, so 14 says nothing either way. Every company on the list is there because it became well known, so it cannot show whether a date helps or hurts.
+
+[famous-companies-mercury.csv](famous-companies-mercury.csv) has each date, what it marks (founded, incorporated, opened or launched), the retrograde it fell in and the source. [Each company's chart](https://chiefofstars.com/companies).
+
 ## Accuracy
 
 Positions agree with the Swiss Ephemeris to within 20 arcseconds and retrograde turns to within 14 minutes, compared at 1,500 moments from 1960 to 2035.
